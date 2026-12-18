@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Thomas Da Graça Barlow’s journalism portfolio. CNBC Europe broadcast production and reporting, non-league football and freelance work in Brazil.">
+<title>Thomas Da Graça Barlow | Journalism portfolio</title>
+<style>
+:root{color-scheme:light;--paper:#fbfaf5;--ink:#192b25;--muted:#47584f;--rule:#c9d1c7;--green:#21463a;--light:#e8eee5;--lime:#e2efb1}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif} a{color:inherit;text-underline-offset:.23em} a:focus-visible{outline:3px solid #52826a;outline-offset:4px} [id]{scroll-margin-top:24px}
+h1,h2,h3,h4,p{margin:0} h1,h2,h3,.package h4{font-family:Georgia,serif;font-weight:400;line-height:1.05} h2{font-size:clamp(2.5rem,5vw,4.7rem);letter-spacing:-.06em} h3{font-size:clamp(1.8rem,3.2vw,2.65rem);letter-spacing:-.045em}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto} .skip{position:absolute;top:10px;left:12px;background:white;padding:.5rem 1rem;transform:translateY(-180%);z-index:2} .skip:focus{transform:translateY(0)}
+header{border-bottom:1px solid var(--rule)} .header-row,.footer-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:70px;gap:12px} .wordmark{font-size:.92rem;font-weight:750;text-decoration:none} .nav,.topic-nav,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px 20px} .nav a{text-decoration:none;font-size:.88rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.42fr);align-items:center;gap:clamp(24px,5vw,70px);padding-block:clamp(46px,8vw,100px)} .hero h1{font-size:clamp(2.95rem,7.7vw,7.1rem);letter-spacing:-.075em;margin-block:13px 22px} .hero h1 span{display:block}
+.label{font-size:.73rem;font-weight:750;line-height:1.4;letter-spacing:.1em;text-transform:uppercase} .intro{color:var(--muted);font-size:clamp(1.02rem,2vw,1.2rem);max-width:58ch} .actions{margin-top:25px}
+.button{display:inline-block;padding:.67rem 1rem;background:var(--green);color:white;text-decoration:none;font-size:.9rem;font-weight:700} .button:hover{background:#32604f} .text-link{font-size:.9rem;font-weight:700}
+.assignment,.freelance{background:var(--green);color:white} .cover-art{display:grid;place-items:center;min-height:160px;overflow:hidden;color:var(--green);background:#dfead5} .signal{position:relative;display:grid;place-items:center;width:min(64%,180px);aspect-ratio:1.65;border:1px solid;border-radius:50%;transform:rotate(-22deg)} .signal::before,.signal::after{content:"";position:absolute;inset:13% -14%;border:1px solid;border-radius:50%;transform:rotate(32deg)} .signal::after{inset:-12% 17%;transform:rotate(-28deg)} .signal span{width:15px;height:15px;background:var(--green);border-radius:50%}
+.assignment-body{padding:clamp(19px,3vw,30px)} .assignment-body h2{font-size:clamp(1.9rem,3vw,2.6rem);margin-block:8px 12px} .assignment .label,.freelance .label{color:var(--lime)}
+.section{border-top:1px solid var(--rule);padding-block:clamp(36px,6vw,70px)} .section-heading,.about,.publication{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:14px 36px} .section-heading{align-items:end;margin-bottom:25px}
+.section-heading>p,.category-intro,.role,.about p{color:var(--muted)} .topic-nav{gap:8px;margin-bottom:30px} .topic-nav a{padding:.42rem .72rem;border:1px solid var(--rule);font-size:.84rem;text-decoration:none} .topic-nav a:hover{background:var(--light);text-decoration:underline}
+.category{border-top:1px solid var(--rule);padding-block:23px 28px} .category:target h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em} .category-intro{margin-top:8px;max-width:75ch}
+.clip-list,.article-list{list-style:none;padding:0;margin:15px 0 0} .clip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr) auto;align-items:start;gap:8px 20px;padding:13px 10px;border-top:1px solid var(--rule)} .clip:last-child{border-bottom:1px solid var(--rule)} .clip:nth-child(odd){background:#f1f3ec} .clip h4{font-size:1rem;line-height:1.3} .role{font-size:.84rem;margin-top:3px} .clip-topic{font-size:.92rem} .clip .text-link{white-space:nowrap}
+.package{margin-top:17px;padding:clamp(20px,4vw,36px);background:var(--light);border-left:4px solid var(--green)} .package h4{font-size:clamp(1.5rem,3.5vw,2.45rem);margin-block:9px 10px} .package p:not(.label){max-width:70ch;margin-bottom:14px}
+.publication .article-list{margin:0} .article-list li+li{border-top:1px solid var(--rule)} .article-list a{display:flex;justify-content:space-between;gap:12px;padding-block:10px;font-weight:650;text-decoration:none} .article-list li:first-child a{padding-top:2px} .article-list a:hover,.nav a:hover,.wordmark:hover{text-decoration:underline}
+.about p+p{margin-top:12px} .freelance{padding-block:clamp(38px,6vw,72px)} .freelance h2{margin-top:8px} .freelance .description{max-width:64ch;margin-block:16px 22px} .freelance .button{background:var(--lime);color:var(--ink)} .freelance .button:hover{background:#f1f8d7} footer{font-size:.83rem;color:var(--muted)}
+@media(max-width:720px){.wrap{width:calc(100% - 32px)}.header-row{align-items:flex-start;flex-direction:column;padding-block:14px}.hero,.section-heading,.about,.publication{grid-template-columns:1fr}.cover-art{min-height:130px}.signal{width:145px}.clip{grid-template-columns:1fr auto}.clip-topic{grid-column:1}.clip .text-link{grid-column:2;grid-row:1 / span 2;align-self:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><div class="wrap header-row">
+  <a class="wordmark" href="#top">Thomas Da Graça Barlow</a>
+  <nav class="nav" aria-label="Main navigation"><a href="#work">Selected work</a><a href="#articles">Articles</a><a href="#conferences">Conferences</a><a href="#about">About</a><a href="#freelance">Freelance</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <p class="label">Journalism &amp; broadcast production · London</p>
+      <h1 id="name">Thomas <span>Da Graça Barlow</span></h1>
+      <p class="intro">I’m a British-Brazilian journalist and News Desk Assistant at CNBC Europe. I take interviews from the initial story idea to air, developing the angle, booking the guest and producing the segment for live television.</p>
+      <div class="actions"><a class="button" href="#work">View selected work ↓</a><a class="text-link" href="#articles">Read my articles</a><a class="text-link" href="#freelance">Freelance in Brazil</a></div>
+    </div>
+    <aside class="assignment" aria-labelledby="assignment-heading">
+      <div class="cover-art" aria-hidden="true"><div class="signal"><span></span></div></div>
+      <div class="assignment-body"><p class="label">Freelance availability</p><h2 id="assignment-heading">Women’s World Cup 2027</h2><p>Based in São Paulo for the tournament and available to travel across Brazil.</p></div>
+    </aside>
+  </section>
+  <section class="section" id="work" aria-labelledby="work-heading">
+    <div class="section-heading"><h2 id="work-heading">Selected work</h2><p>I researched, booked and produced the interviews below, including the conference interviews. My Brazil election coverage also includes a TV package I researched and produced and an on-air read I researched.</p></div>
+    <nav class="topic-nav" aria-label="Browse by topic"><a href="#football">Football</a><a href="#brazil">Brazil</a><a href="#geopolitics">Geopolitics</a><a href="#midterms">U.S. midterms</a><a href="#ceos">CEOs &amp; business</a><a href="#general">General interviews</a><a href="#conferences">Conferences</a></nav>
+    <div id="interviews"></div>
+    <template id="brazil-package">
+      <article class="package">
+        <p class="label">CNBC Europe · TV package · 2 October 2026</p>
+        <h4>What was at stake for Brazil’s economy in the presidential election</h4>
+        <p>I led CNBC Europe’s coverage of Brazil’s 2026 presidential election, drawing on my knowledge of the country and the region. I researched and produced this TV package on what the vote could mean for Brazil’s economy.</p>
+        <div class="nav"><a class="button" href="https://www.cnbc.com/video/2026/10/02/whatas-at-stake-for-brazilas-economy-ahead-of-the-presidential-vote.html" target="_blank" rel="noopener noreferrer">Watch the package on CNBC ↗</a><a class="text-link" href="#cnbc-article">Read the election article ↓</a></div>
+      </article>
+    </template>
+  </section>
+  <section class="section" id="articles" aria-labelledby="articles-heading">
+    <div class="section-heading"><h2 id="articles-heading">Articles</h2><p>Reporting on Brazilian politics and economics, plus non-league match reports, interviews and football features.</p></div>
+    <nav class="topic-nav" aria-label="Browse by publication"><a href="#cnbc-articles">CNBC</a><a href="#non-league-paper">The Non-League Paper</a><a href="#the-badger">The Badger</a></nav>
+    <div id="article-lists"></div>
+  </section>
+  <section class="section" id="conferences" aria-labelledby="conferences-heading">
+    <div class="section-heading"><h2 id="conferences-heading">Live from conferences</h2><p>I booked guests and produced interviews on site for CNBC Europe at both conferences, covering European credit, investment, banking and the outlook for industry.</p></div>
+    <div id="conference-clips"></div>
+  </section>
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About</h2>
+    <div><p>I was born in Brazil and grew up in England. I work in English and Brazilian Portuguese and am a full member of the Football Writers’ Association and the Sports Journalists’ Association.</p><p>At CNBC Europe, I primarily support <em>Squawk Box Europe</em>, producing interviews and TV packages and contributing to CNBC.com. I’ve also helped deliver live programmes from conferences, sourcing guests and coordinating camera crews and on-site logistics.</p></div>
+  </section>
+</div>
+<section class="freelance" id="freelance" aria-labelledby="freelance-heading"><div class="wrap">
+  <p class="label">São Paulo · 2027</p><h2 id="freelance-heading">Work with me in Brazil</h2>
+  <p class="description">I’m available throughout the 2027 FIFA Women’s World Cup for freelance reporting, research, production and on-the-ground logistics. I have the right to work in Brazil and can support print, digital and broadcast teams in English and Portuguese.</p>
+  <a class="button" href="https://www.linkedin.com/search/results/people/?keywords=Thomas%20Da%20Gra%C3%A7a%20Barlow" target="_blank" rel="noopener noreferrer">Find me on LinkedIn ↗</a>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><p>Thomas Da Graça Barlow · Journalism portfolio</p><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const interviews = [
+  {
+    id: "football", title: "Football",
+    intro: "The business of football, from the World Cup’s effect on betting and the high street to the investment case for Premier League clubs.",
+    clips: [
+      ["Kieran Maguire", "Football finance expert", "What the World Cup meant for the gambling industry", "/video/2026/07/13/gambling-industry-has-hugely-benefited-from-world-cup-says-professor.html"],
+      ["Jenni Matthews", "Retail analyst, MRI Software", "How the World Cup drove footfall", "/video/2026/07/17/world-cup-has-been-a-major-footfall-driver-says-analyst.html"],
+      ["Bill Bush CBE", "Former Executive Director and Senior Adviser to the Premier League", "Football clubs as trophy assets", "/video/2026/08/21/football-clubs-offer-growth-as-trophy-assets-ex-epl-executive.html"]
+    ]
+  },
+  {
+    id: "brazil", title: "Brazil", featureId: "brazil-package",
+    clips: [
+      ["Dr Pedro Schilling de Carvalho", "Assistant Professor of Financial Law, UCL", "How geopolitics strengthens the case for a digital euro", "/video/2026/08/20/ucl-broader-geopolitics-strengthen-case-for-digital-euro.html"],
+      ["Nicolas Jaquier", "Portfolio Manager, Emerging Market Debt, Ninety One", "The case for investing in Brazil", "/video/2026/10/02/ninetyone-brazil-still-offers-very-good-returns.html"],
+      ["Lula’s election victory", "Research for CNBC Europe’s on-air read", "Brazil’s presidential election result", "/video/2026/10/26/lula-bolsonaro-brazil-election.html"]
+    ]
+  },
+  {
+    id: "geopolitics", title: "Geopolitics",
+    clips: [
+      ["Dr H. A. Hellyer", "Senior Fellow, Royal United Services Institute and the Center for American Progress", "Iranian control of the Strait of Hormuz", "/video/2026/08/10/strait-of-hormuz-will-be-under-more-iranian-control-than-before-war-rusi-analyst.html"]
+    ]
+  },
+  {
+    id: "midterms", title: "U.S. Midterms",
+    intro: "I worked on CNBC Europe’s coverage of the U.S. midterms, booking guests and producing segments.",
+    clips: [
+      ["James Bindenagel", "Former U.S. Chargé d’Affaires to Germany", "Reaction to the midterm results", "/video/2026/11/04/america-has-come-together-bindenagel-on-midterm-results.html"],
+      ["Mitchell Reiss", "Distinguished Fellow, RUSI International", "What the midterm results could mean for the administration", "/video/2026/11/04/rusi-the-secretary-of-war-is-most-likely-candidate-to-be-replaced.html"]
+    ]
+  },
+  {
+    id: "ceos", title: "CEOs & business",
+    intro: "Interviews with chief executives and specialists across finance, energy, consumer brands, transport and corporate governance.",
+    clips: [
+      ["Andy Briggs", "CEO, Standard Life", "Interest rates and long-term saving", "/video/2026/09/07/standard-life-ceo-interest-rates-less-a-concern-for-long-term-savers.html"],
+      ["Jacob Aarup-Andersen", "CEO, Carlsberg", "Changing drinking habits across generations", "/datapreview/video/2026/10/29/carlsberg-ceo-all-generations-are-moderating-alcohol-consumption.html"],
+      ["Anders Opedal", "CEO, Equinor", "The Jackdaw and Rosebank oil and gas fields", "/video/2026/10/29/equinor-ceo-welcome-jackdaw-and-rosebank-oil-and-gas-fields.html"],
+      ["Berta de Pablos-Barbier", "CEO, Pandora", "Black Friday and consumer sentiment", "/video/2026/11/26/pandora-ceo-consumers-value-black-friday-low-sentiment.html"],
+      ["Sebastian Mallaby", "Author of The Infinity Machine and 2026 FT and Standard Chartered Business Book of the Year winner", "DeepMind, Demis Hassabis and the future of AI", "/video/2026/12/03/ft-biz-book-of-the-year-ai-may-be-humanityas-most-important-invention.html"],
+      ["Philip Stiles", "Associate Professor, Cambridge Judge Business School", "What political pressure reveals about Nvidia’s board", "/datapreview/video/2026/12/03/university-of-cambridge-trump-pressure-exposes-nvidia-board-weakness.html?$DEVICE$=mobile-touch"],
+      ["Svein Tore Holsether", "CEO, Yara International", "Rising energy prices and European industry", "/video/2026/10/22/yara-ceo-spiraling-european-energy-prices-simply-not-good-enough.html"],
+      ["Håkan Samuelsson", "CEO, Volvo", "Volvo’s shares and company outlook", "/video/2026/10/23/volvo-shares-ceo-.html"],
+      ["Jens Lund", "CEO, DSV", "Tariffs, geopolitics and record customs activity", "/video/2026/10/21/dsv-customs-activity-at-record-high-as-tariffs-and-geopolitics-bite.html"]
+    ]
+  },
+  {
+    id: "general", title: "General interviews",
+    clips: [
+      ["Richard Donnell", "Executive Director, Zoopla", "Why higher mortgage rates hit first-time buyers hardest", "/video/2026/09/01/zoopla-higher-mortgage-rates-hit-first-time-buyers-hardest.html"],
+      ["Cailin Birch", "Head of Markets and Insights, Economist Intelligence Unit", "CNBC interview", "/id/108531420"],
+      ["Yang Wang", "Principal Analyst, Counterpoint Research", "The wider significance of Anthropic’s IPO", "/video/2026/11/18/counterpoint-the-ipo-is-not-only-about-anthropic.html"]
+    ]
+  }
+];
+
+const conferences = [
+  {
+    id: "jp-morgan", title: "J.P. Morgan Leveraged Finance Conference",
+    intro: "September 2026 · Guest booking and on-site production",
+    clips: [
+      ["Daniel Lamy", "Head of European Credit Strategy Research, J.P. Morgan", "The year so far in European credit", "/video/2026/09/09/j-p-morgan-european-credit-has-had-a-relatively-boring-year-so-far.html"],
+      ["Ben Thompson", "Head of EMEA Leveraged Finance Capital Markets, J.P. Morgan", "Ratings agencies’ cautious approach", "/video/2026/09/09/j-p-morgan-sees-conservative-approach-from-ratings-agencies.html"],
+      ["Tristram Leach", "Chief Investment Officer, EMEA and Co-Head of European Credit & Hybrid Equity, Apollo", "Europe’s access to capital", "/video/2026/09/09/europeas-access-to-capital-remains-constrained-apollo.html"],
+      ["Sanjay Jhamna", "Global Head of Credit Trading, J.P. Morgan", "Uncertainty over the future workforce", "/video/2026/09/09/j-p-morgan-we-do-not-know-what-the-future-workforce-will-look-like.html"],
+      ["Ralf Göttel", "CEO, Benteler", "Chinese EV quality and European standards", "/video/2026/09/09/benteler-chinese-ev-quality-can-exceed-european-standards.html"]
+    ]
+  },
+  {
+    id: "bank-of-america", title: "Bank of America Annual Financials CEO Conference",
+    intro: "September 2026 · Guest booking and on-site production",
+    clips: [
+      ["Antoine Forterre", "CFO and COO, Man Group", "Why clients want more liquidity in their portfolios", "/video/2026/09/22/man-group-cfo-clients-looking-for-more-liquidity-in-their-portfolios.html"],
+      ["Lars Machenil", "CFO, BNP Paribas", "Political willingness to pass the French budget", "/datapreview/video/2026/09/23/bnp-paribas-cfo-see-political-willingness-to-get-french-budget-passed.html?$DEVICE$=mobile-touch"],
+      ["Clotilde L’Angevin", "CFO, Crédit Agricole", "The French debate on fiscal sustainability", "/datapreview/video/2026/09/23/cradit-agricole-cfo-french-debate-on-fiscal-sustainability-avery-importanta.html?$DEVICE$=mobile-touch"]
+    ]
+  }
+];
+
+const publications = [
+  {
+    id: "cnbc-articles", name: "CNBC", base: "https://www.cnbc.com",
+    articles: [
+      ["Brazil votes in high-stakes election as U.S.-China rivalry and debt loom large", "/2026/10/02/brazil-election-bolsonaro-lula-china-trump.html", "Contributed reporting · 2 October 2026", "cnbc-article"]
+    ]
+  },
+  {
+    id: "non-league-paper", name: "The Non-League Paper",
+    base: "https://www.thenonleaguefootballpaper.com/latest-news/",
+    articles: [
+      ["Cooper’s Hawk-eye nips in", "non-league-paper/603806/coopers-hawk-eye-nips-in/"],
+      ["Macauley Bonne: AFCON reignited my belief as I search for my next club", "601134/afcon-gave-me-renewed-belief/"],
+      ["SE Dons set to make a bow", "step-five-and-six-and-below/step-5/southern-counties-east-premier/582314/se-dons-set-to-make-a-bow/"],
+      ["Ardley has set sights at the top", "non-league-paper/581711/ardley-has-set-sights-at-the-top/"],
+      ["Brentwood Town’s Keith Rowland: We fear no one!", "step-3/isthmian-league/isthmian-league-premier/581175/brentwood-towns-rowland-we-fear-no-one/"],
+      ["Effiong double sees Cards cruise", "general/581058/effiong-double-sees-cards-cruise/"],
+      ["Connor Brooks lands a dream move", "step-4/isthmian-league-north/581196/connor-lands-a-dream-move/"],
+      ["‘Near miss’ can help AFC Whyteleafe blossom", "step-4/isthmian-league-south-east/581199/near-miss-can-help-afc-whyteleafe-blossom/"],
+      ["Carshalton Athletic: Robins can fly on their new carpet", "step-3/isthmian-league/isthmian-league-premier/580431/carshalton-athletic-robins-can-fly-on-their-new-carpet/"],
+      ["Ellis aims to keep Brickies building up", "non-league-paper/580458/ellis-aims-to-keep-brickies-building-up/"],
+      ["Carshalton Athletic overcome AFC Whyteleafe", "step-3/isthmian-league/isthmian-league-premier/580321/carshalton-athletic-overcome-afc-whyteleafe/"]
+    ]
+  },
+  {
+    id: "the-badger", name: "The Badger", base: "https://thebadgeronline.com/",
+    note: "Some of my articles for The Badger appeared exclusively in the print edition.",
+    articles: [
+      ["In conversation with Misha Djemaili", "2026/03/in-conversation-with-misha-djemaili/"],
+      ["Looking into Luta Pela Paz", "2026/02/looking-into-luta-pela-paz/"],
+      ["Exclusive Interview with Luis Shamshoum", "2025/12/exclusive-interview-with-luis-shamshoum/"],
+      ["Lewes FC And Their Refreshing Take on Modern Football", "2025/11/lewes-fc-and-their-refreshing-take-on-modern-football/"],
+      ["Will Roberto De Zerbi Leave Brighton at the End of the Season?", "2024/04/will-roberto-de-zerbi-leave-brighton-at-the-end-of-the-season/"]
+    ]
+  }
+];
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function externalLink(text, url, className) {
+  const link = element("a", text, className);
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+function renderCategories(container, categories) {
+  for (const category of categories) {
+    const section = element("section", "", "category");
+    section.id = category.id;
+    const heading = element("h3", category.title);
+    heading.id = category.id + "-heading";
+    section.setAttribute("aria-labelledby", heading.id);
+    section.append(heading);
+    if (category.intro) section.append(element("p", category.intro, "category-intro"));
+    if (category.featureId) section.append(document.getElementById(category.featureId).content.cloneNode(true));
+
+    const list = element("ul", "", "clip-list");
+    for (const [name, role, topic, path] of category.clips) {
+      const clip = element("li", "", "clip");
+      const guest = element("div");
+      guest.append(element("h4", name), element("p", role, "role"));
+      const link = externalLink("CNBC clip ↗", "https://www.cnbc.com" + path, "text-link");
+      link.setAttribute("aria-label", "CNBC clip — " + name + " (opens in a new tab)");
+      clip.append(guest, element("p", topic, "clip-topic"), link);
+      list.append(clip);
+    }
+    section.append(list);
+    container.append(section);
+  }
+}
+
+function renderPublications(container) {
+  for (const publication of publications) {
+    const section = element("section", "", "category publication");
+    section.id = publication.id;
+    const heading = element("h3", publication.name);
+    heading.id = publication.id + "-heading";
+    section.setAttribute("aria-labelledby", heading.id);
+    const headingBlock = element("div");
+    headingBlock.append(heading);
+    if (publication.note) headingBlock.append(element("p", publication.note, "category-intro"));
+
+    const list = element("ul", "", "article-list");
+    for (const [title, path, credit, id] of publication.articles) {
+      const item = element("li");
+      if (id) item.id = id;
+      const link = externalLink(title, publication.base + path);
+      const arrow = element("span", "↗");
+      arrow.setAttribute("aria-hidden", "true");
+      link.append(arrow);
+      item.append(link);
+      if (credit) item.append(element("p", credit, "role"));
+      list.append(item);
+    }
+    section.append(headingBlock, list);
+    container.append(section);
+  }
+}
+
+renderCategories(document.getElementById("interviews"), interviews);
+renderPublications(document.getElementById("article-lists"));
+renderCategories(document.getElementById("conference-clips"), conferences);
+</script>
+</body>
+</html>
